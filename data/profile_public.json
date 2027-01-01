@@ -1,0 +1,37 @@
+{
+  "name": "汤亮",
+  "englishName": "Tang Liang",
+  "hometown": "福建泉州（通闽南语）",
+  "politicalStatus": "中共党员",
+  "education": {
+    "school": "三亚学院",
+    "major": "酒店管理（奢侈品管理与开发方向）",
+    "degree": "本科（2023.09 – 2027.06）",
+    "gpa": "3.92（专业第一）",
+    "comprehensiveRanking": "综合测评第一名",
+    "scholarships": [
+      "国家励志奖学金",
+      "学习优秀二等奖学金",
+      "创新实践一等奖学金",
+      "三好学生"
+    ]
+  },
+  "onlinePortfolio": {
+    "insightour": "https://www.insightour.cn/",
+    "github": "https://github.com/19905058738/tangliang-ai-portfolio"
+  },
+  "aiToolchain": [
+    "Codex",
+    "Antigravity",
+    "Gemini",
+    "Kimi",
+    "ChatGPT"
+  ],
+  "highlights": [
+    "极氪广州单元销售工作量榜单前 3.3%（5/151）｜吉利 G-Talker 全国总决赛冠军",
+    "三亚亚特兰蒂斯酒店好评率 91.4%（第 5/41）｜直客通增销 4.6 万元｜日均对接 15+ 间客房",
+    "泉州大寺逅酒店前台兼管家｜噪音客诉逆转五星好评与书面感谢信",
+    "两岸青年实习交流活动（三亚悦澜湾君澜酒店）礼宾岗 · 单位负责人｜闽南语对接 6 位台湾同胞｜优秀实习生",
+    "「智析文旅」「海南咖啡庄园省级大创」「商业精英挑战赛航天主题酒店」三项核心项目负责人"
+  ]
+}
